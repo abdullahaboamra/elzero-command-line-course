@@ -12,7 +12,13 @@ Covers **Lessons 23 – 27** from Elzero Web School's Command Line course.
 ## Key Concepts
 
 - **Shebang:** `#!/bin/bash` at the top of the file tells the system which interpreter to use.
-- **Make executable:** `chmod +x script.sh` (`chmod` = **Ch**ange **Mod**e, `+x` = add e**x**ecute permission) and run with `./script.sh`.
+- **Create / Edit a script:**
+  - `nano script.sh` — Edit in terminal (`Ctrl + O` + `Enter` to save, `Ctrl + X` to exit).
+  - `code script.sh` — Open/create file in VS Code.
+  - `cat > script.sh << "EOF"` — Write multi-line content directly in terminal, then type `EOF` on a new line to finish.
+- **Run a script:**
+  - `bash script.sh` — Run directly with `bash` (works on Windows Git Bash / WSL without `chmod +x`).
+  - `chmod +x script.sh` (`chmod` = **Ch**ange **Mod**e, `+x` = add e**x**ecute permission), then `./script.sh`.
 - **Variables:** `name="Elzero"` (no spaces around `=`), accessed with `"$name"`.
 - **User Input:** `read -p "Prompt: " var_name` (`-p` = **P**rompt message before reading input)
 - **Conditions:**

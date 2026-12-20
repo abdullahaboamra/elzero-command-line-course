@@ -35,15 +35,16 @@ Located in [`05-simple-bash-scripts/scripts/`](./05-simple-bash-scripts/scripts/
 
 ### Quick Start
 
-> **Windows Note:** Run `.sh` scripts using **Git Bash** or **WSL** (Linux/macOS terminals work natively).
+> **Windows Note:** Run `.sh` scripts using **Git Bash** or **WSL** (Linux/macOS terminals work natively). You can also run any script directly with `bash script.sh` without needing `chmod +x`.
 
 ```bash
 cd 05-simple-bash-scripts/scripts
 
-# Make scripts executable (Linux / macOS / WSL / Git Bash)
-chmod +x *.sh
+# Run directly with bash (works on Git Bash / WSL / Linux / macOS)
+bash 01-basic-commands.sh
 
-# Run a script
+# Or make scripts executable and run with ./
+chmod +x *.sh
 ./01-basic-commands.sh
 ./02-project-generator.sh
 ./03-script-arguments.sh "Abdullah" "Command Line" "2h 42m" "Free"

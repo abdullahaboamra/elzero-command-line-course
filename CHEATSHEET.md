@@ -120,5 +120,25 @@ echo "Hello $name, welcome to $course!"
 echo "Script: $0 | First Arg: $1 | Total Args: $#"
 ```
 
-- Make executable: `chmod +x script.sh` (`chmod` = **Ch**ange **Mod**e, `+x` = add e**x**ecute permission)
-- Run script: `./script.sh` or `bash script.sh`
+- Make executable: `chmod +x script.sh` (`chmod` = **Ch**ange **Mod**e, `+x` = add e**x**ecute permission) and run with `./script.sh`
+- Or run directly without `chmod`: `bash script.sh` (works cleanly on Windows Git Bash / WSL / Linux / macOS)
+
+### Creating & Editing Files From Terminal
+- **Using `nano` (Terminal Editor):**
+  ```bash
+  nano script.sh
+  ```
+  - Write your code, then press `Ctrl + O` + `Enter` to **save** (**O**utput), and `Ctrl + X` to **exit**.
+- **Using VS Code (`code`):**
+  ```bash
+  code script.sh        # Open (or create) file in VS Code
+  code .                # Open current folder in VS Code
+  ```
+- **Using `cat` with Here Document (`EOF`):**
+  ```bash
+  cat > script.sh << "EOF"
+  #!/bin/bash
+  echo "Hello World"
+  EOF
+  ```
+  - Type your lines, press `Enter`, then type `EOF` on a new line to finish and save.
