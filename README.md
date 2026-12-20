@@ -16,11 +16,11 @@ Structured notes, command cheat sheets, and practice Bash scripts from the **Com
 
 | Section | Lessons | Focus |
 |---|---|---|
-| [01 - Getting Started and Managing Files](./01-getting-started-and-managing-files/notes.md) | 1 – 8 | `pwd`, `cd`, `ls`, `mkdir`, `touch`, `cp`, `mv`, `rm`, `rmdir` |
-| [02 - Working With File Contents](./02-working-with-file-contents/notes.md) | 9 – 13 | `cat`, `head`, `tail`, `less`, `>`, `>>`, `grep`, `\|`, `sort`, `uniq`, `wc` |
-| [03 - Working Efficiently in the Terminal](./03-working-efficiently-in-terminal/notes.md) | 14 – 18 | Listing flags, paths, keyboard shortcuts, `history`, `;`, `&&`, `\|\|` |
-| [04 - Finding and Matching Files](./04-finding-and-matching-files/notes.md) | 19 – 22 | Wildcards (`*`, `?`, `[...]`), `find`, and `alias` |
-| [05 - Simple Bash Scripts](./05-simple-bash-scripts/notes.md) | 23 – 27 | Shebang, variables, `read`, `if/else`, positional arguments (`$1`, `$#`) |
+| [01 - Getting Started and Managing Files](./01-getting-started-and-managing-files/notes.md) | 1 – 8 | `pwd`, `cd`, `ls`, `mkdir`, `touch`, `cp`, `mv`, `rm`, `rmdir` ([Assignments](./01-getting-started-and-managing-files/assignments/README.md)) |
+| [02 - Working With File Contents](./02-working-with-file-contents/notes.md) | 9 – 13 | `cat`, `head`, `tail`, `less`, `>`, `>>`, `grep`, `\|`, `sort`, `uniq`, `wc` ([Assignments](./02-working-with-file-contents/assignments/README.md)) |
+| [03 - Working Efficiently in the Terminal](./03-working-efficiently-in-terminal/notes.md) | 14 – 18 | Listing flags, paths, keyboard shortcuts, `history`, `;`, `&&`, `\|\|` ([Assignments](./03-working-efficiently-in-terminal/assignments/README.md)) |
+| [04 - Finding and Matching Files](./04-finding-and-matching-files/notes.md) | 19 – 22 | Wildcards (`*`, `?`, `[...]`), `find`, and `alias` ([Assignments](./04-finding-and-matching-files/assignments/README.md)) |
+| [05 - Simple Bash Scripts](./05-simple-bash-scripts/notes.md) | 23 – 27 | Shebang, variables, `read`, `if/else`, positional arguments (`$1`, `$#`) ([Assignments](./05-simple-bash-scripts/assignments/README.md)) |
 
 ## Practice Bash Scripts
 

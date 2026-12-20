@@ -20,15 +20,19 @@ Covers **Lessons 19 – 22** from Elzero Web School's Command Line course.
 
 ## Finding Files & Aliases
 
-- `find <path> -name "<pattern>"` — Find files by name
+- `find <path> -name "<pattern>"` — **Find** files by name (`-name` = **Name** pattern)
+  - `-type d` — **Type** **D**irectory (`d` = Directory, `f` = File)
   ```bash
   find . -name "*.js"
   find . -type d -name "css"
   ```
-- `alias name='command'` — Create a shortcut for a long command
+- `alias name='command'` — Create a shortcut (**Alias**) for a long command
   ```bash
-  alias ll='ls -la'
+  alias ll='ls -la'   # -l = Long, -a = All
   alias gs='git status'
   ```
-- `unalias name` — Remove an alias
+- `unalias name` — Remove (**Unalias**) an existing alias
 - Persist aliases by adding them to `~/.bashrc` or `~/.bash_profile`.
+
+## Assignments
+- [Section 04 Assignments (Lessons 19 – 22)](./assignments/README.md) — 5 hands-on tasks covering wildcards (`*`, `?`, `[...]`), `find`, and `alias`.

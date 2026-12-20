@@ -12,12 +12,12 @@ Covers **Lessons 23 – 27** from Elzero Web School's Command Line course.
 ## Key Concepts
 
 - **Shebang:** `#!/bin/bash` at the top of the file tells the system which interpreter to use.
-- **Make executable:** `chmod +x script.sh` and run with `./script.sh`.
+- **Make executable:** `chmod +x script.sh` (`chmod` = **Ch**ange **Mod**e, `+x` = add e**x**ecute permission) and run with `./script.sh`.
 - **Variables:** `name="Elzero"` (no spaces around `=`), accessed with `"$name"`.
-- **User Input:** `read -p "Prompt: " var_name`
+- **User Input:** `read -p "Prompt: " var_name` (`-p` = **P**rompt message before reading input)
 - **Conditions:**
   ```bash
-  if [ -z "$var" ]; then
+  if [ -z "$var" ]; then       # -z = Zero length (checks if string is empty)
       echo "Empty"
   elif [ "$var" = "yes" ]; then
       echo "Confirmed"
@@ -31,3 +31,6 @@ Covers **Lessons 23 – 27** from Elzero Web School's Command Line course.
 - [01-basic-commands.sh](./scripts/01-basic-commands.sh) — Basic commands, `pwd`, and `read` pause.
 - [02-project-generator.sh](./scripts/02-project-generator.sh) — Interactive frontend project folder/file generator using `read` and `if/else`.
 - [03-script-arguments.sh](./scripts/03-script-arguments.sh) — Using positional arguments (`$1`–`$4`) and `$#`.
+
+## Assignments
+- [Section 05 Assignments (Lessons 23 – 27)](./assignments/README.md) — 4 hands-on Bash scripting tasks (`welcome.sh`, `profile.sh`, `student.sh`, `project.sh`).
