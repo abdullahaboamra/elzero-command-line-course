@@ -11,6 +11,7 @@ Structured notes, command cheat sheets, and practice Bash scripts from the **Com
 - **Source:** [Elzero Academy — Command Line](https://elzero.org/courses/command-line) ([YouTube Playlist](https://www.youtube.com/playlist?list=PLPekubhUiZ90))
 - **Scope:** 27 lessons across 5 sections
 - **Key Skills:** File & directory management, text processing & pipes, terminal productivity, pattern matching, and Bash scripting basics.
+- **Quick Reference:** [Full Command & Flag Cheat Sheet](./CHEATSHEET.md)
 
 ## Repository Structure
 
@@ -29,19 +30,24 @@ Located in [`05-simple-bash-scripts/scripts/`](./05-simple-bash-scripts/scripts/
 - [`01-basic-commands.sh`](./05-simple-bash-scripts/scripts/01-basic-commands.sh) — Executes basic commands, prints the working directory, and waits for user input.
 - [`02-project-generator.sh`](./05-simple-bash-scripts/scripts/02-project-generator.sh) — Interactive script that validates input and scaffolds a frontend project (`index.html`, `css/style.css`, `js/main.js`, `imgs/`).
 - [`03-script-arguments.sh`](./05-simple-bash-scripts/scripts/03-script-arguments.sh) — Demonstrates positional script arguments (`$1`–`$4`) and argument count (`$#`).
+- [`04-backup.sh`](./05-simple-bash-scripts/scripts/04-backup.sh) — Creates a timestamped backup copy of any directory.
+- [`05-log-analyzer.sh`](./05-simple-bash-scripts/scripts/05-log-analyzer.sh) — Summarizes lines, errors, warnings, and top repeated errors in a log file.
 
 ### Quick Start
+
+> **Windows Note:** Run `.sh` scripts using **Git Bash** or **WSL** (Linux/macOS terminals work natively).
 
 ```bash
 cd 05-simple-bash-scripts/scripts
 
-# Make scripts executable (Linux / macOS / WSL)
+# Make scripts executable (Linux / macOS / WSL / Git Bash)
 chmod +x *.sh
 
 # Run a script
 ./01-basic-commands.sh
 ./02-project-generator.sh
 ./03-script-arguments.sh "Abdullah" "Command Line" "2h 42m" "Free"
+./04-backup.sh ../../01-getting-started-and-managing-files
 ```
 
 ## License

@@ -3,6 +3,7 @@
 # Run from inside 01-getting-started-and-managing-files/assignments/
 
 echo "=== Assignment 01: Prepare Practice Workspace ==="
+rm -rf Command-Line-Practice
 pwd
 mkdir -p Command-Line-Practice
 cd Command-Line-Practice || exit 1

@@ -31,6 +31,8 @@ Covers **Lessons 23 – 27** from Elzero Web School's Command Line course.
 - [01-basic-commands.sh](./scripts/01-basic-commands.sh) — Basic commands, `pwd`, and `read` pause.
 - [02-project-generator.sh](./scripts/02-project-generator.sh) — Interactive frontend project folder/file generator using `read` and `if/else`.
 - [03-script-arguments.sh](./scripts/03-script-arguments.sh) — Using positional arguments (`$1`–`$4`) and `$#`.
+- [04-backup.sh](./scripts/04-backup.sh) — Timestamped directory backup using `cp -r`, `mkdir -p`, and `date`.
+- [05-log-analyzer.sh](./scripts/05-log-analyzer.sh) — Log summary using `grep`, `sort`, `uniq -c`, and `wc -l`.
 
 ## Assignments
 - [Section 05 Assignments (Lessons 23 – 27)](./assignments/README.md) — 4 hands-on Bash scripting tasks (`welcome.sh`, `profile.sh`, `student.sh`, `project.sh`).

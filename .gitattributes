@@ -1,0 +1,5 @@
+# Auto-detect text files and normalize to LF in the repository
+* text=auto
+
+# Bash scripts must always use LF line endings (even on Windows)
+*.sh text eol=lf

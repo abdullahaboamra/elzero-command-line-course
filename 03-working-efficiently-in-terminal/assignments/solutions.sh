@@ -33,6 +33,7 @@ echo "Run interactively: history | grep \"mkdir\""
 
 echo ""
 echo "=== Assignment 05: Multiple Commands ==="
+rm -rf Success-Test
 mkdir Success-Test && echo "Directory Created"
 mkdir Success-Test || echo "Creation Failed"
 pwd ; ls
